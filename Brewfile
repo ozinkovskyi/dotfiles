@@ -30,5 +30,3 @@ brew "awscli"
 cask "iterm2"
 cask "rectangle"
 
-# trying
-brew "neovim"

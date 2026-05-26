@@ -1,0 +1,9 @@
+# Global gitignore.
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+.python-version
+.nvmrc
+.env.local

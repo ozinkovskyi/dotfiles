@@ -1,0 +1,20 @@
+# The 12 aliases I use ≥ 3 times/week. If a new alias hasn't been used
+# in a month, it gets deleted.
+
+# Git
+alias g='git'
+alias gs='git status'
+alias gd='git diff'
+alias gco='git checkout'
+alias gp='git push'
+alias gl='git log --oneline -20'
+
+# Navigation
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ls='ls -G'        # macOS-flavored color ls
+alias ll='ls -lah'
+
+# Misc
+alias k='kubectl'
+alias tf='terraform'

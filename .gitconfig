@@ -1,0 +1,47 @@
+[user]
+    name = ozinkovskyi
+    email = me@example.com
+    signingkey = REPLACE_WITH_YOUR_GPG_OR_SSH_KEY_ID
+
+[commit]
+    gpgsign = true
+
+[gpg]
+    format = ssh
+
+[init]
+    defaultBranch = main
+
+[pull]
+    rebase = true
+
+[push]
+    autoSetupRemote = true
+    default = current
+
+[rebase]
+    autosquash = true
+    autostash = true
+
+[merge]
+    conflictstyle = zdiff3
+
+[diff]
+    algorithm = histogram
+    colorMoved = default
+
+[alias]
+    s = status -sb
+    co = checkout
+    br = branch
+    last = log -1 HEAD
+    lg = log --oneline --graph --decorate -20
+    amend = commit --amend --no-edit
+    undo = reset HEAD~1 --mixed
+    please-force = push --force-with-lease
+
+[core]
+    excludesfile = ~/.config/git/ignore
+
+[url "git@github.com:"]
+    insteadOf = https://github.com/

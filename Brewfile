@@ -29,3 +29,6 @@ brew "awscli"
 # Casks
 cask "iterm2"
 cask "rectangle"
+
+# trying
+brew "neovim"
